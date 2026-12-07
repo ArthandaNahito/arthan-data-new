@@ -1,0 +1,245 @@
+{
+  "versi": 1,
+  "cards": [
+    {
+      "uid": "5397711A760001",
+      "nama": "Bangkalan",
+      "kategori": "legends",
+      "gambar": "/img/bangkalan.jpg",
+      "audio": "/audio/xcool.mp3",
+      "fakta": "Pacuan dua pasang sapi berhias mahkota melaju kencang di lintasan."
+    },
+    {
+      "uid": "53EE711A760001",
+      "nama": "Banyuwangi",
+      "kategori": "legends",
+      "gambar": "/img/banyuwangi.jpg",
+      "audio": "/audio/myordinarylife.mp3",
+      "fakta": "Tarian penyambutan khas Suku Osing dengan mahkota omprok keemasan megah."
+    },
+    {
+      "uid": "53F4711A760001",
+      "nama": "Blitar",
+      "kategori": "legends",
+      "gambar": "/img/blitar.jpg",
+      "audio": "/audio/beggingyou.mp3",
+      "fakta": "Ritual memandikan pusaka gong keramat setiap bulan Maulid untuk keselamatan."
+    },
+    {
+      "uid": "5341701A760001",
+      "nama": "Bojonegoro",
+      "kategori": "legends",
+      "gambar": "/img/bojonegoro.jpg",
+      "audio": "/audio/dancing.mp3",
+      "fakta": "Penari menirukan gerakan patah-patah boneka wayang kayu tiga dimensi."
+    },
+    {
+      "uid": "534A701A760001",
+      "nama": "Bondowoso",
+      "kategori": "legends",
+      "gambar": "/img/bondowoso.jpg",
+      "audio": "/audio/estcequetumaimes.mp3",
+      "fakta": "Tarian singa putih melambangkan keberanian tokoh pembabat alas wilayah Bondowoso."
+    },
+    {
+      "uid": "53F6711A760001",
+      "nama": "Gresik",
+      "kategori": "legends",
+      "gambar": "/img/gresik.jpg",
+      "audio": "/audio/kaijusakanacation.mp3",
+      "fakta": "Lampion kubus bergambar cerita warga yang dinyalakan saat bulan Ramadan."
+    },
+    {
+      "uid": "539F711A760001",
+      "nama": "Jember",
+      "kategori": "legends",
+      "gambar": "/img/jember.jpg",
+      "audio": "/audio/loveme.mp3",
+      "fakta": "Harmoni musik kentongan bambu pengiring arak-arakan boneka raksasa khas Jember."
+    },
+    {
+      "uid": "53A2711A760001",
+      "nama": "Jombang",
+      "kategori": "legends",
+      "gambar": "/img/jombang.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Teater rakyat humoris asli Jombang yang dibuka pantun kidungan jula-juli."
+    },
+    {
+      "uid": "5398711A760001",
+      "nama": "Malang",
+      "kategori": "legends",
+      "gambar": "/img/kab_malang.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Pertunjukan topeng kayu berukir detail yang mengisahkan cerita Panji legendaris."
+    },
+    {
+      "uid": "533F701A760001",
+      "nama": "Kediri",
+      "kategori": "legends",
+      "gambar": "/img/kediri.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Seni kuda lumping legendaris dengan lecutan pecut menggelegar seperti tembakan."
+    },
+    {
+      "uid": "53F9711A760001",
+      "nama": "Lamongan",
+      "kategori": "legends",
+      "gambar": "/img/lamongan.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Tarian lincah meniru penjual nasi boran menjajakan bakul di kepala."
+    },
+    {
+      "uid": "5399711A760001",
+      "nama": "Lumajang",
+      "kategori": "legends",
+      "gambar": "/img/lumajang.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Atraksi kuda terlatih berhias meriah yang menari mengikuti irama gamelan."
+    },
+    {
+      "uid": "5347701A760001",
+      "nama": "Madiun",
+      "kategori": "legends",
+      "gambar": "/img/madiun.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Kesenian pengusir wabah dari bunyi bedug dan korekan kayu"
+    },
+    {
+      "uid": "5390711A760001",
+      "nama": "Magetan",
+      "kategori": "legends",
+      "gambar": "/img/magetan.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Ritual melarung tumpeng raksasa sebagai syukur kesuburan Telaga Sarangan."
+    },
+    {
+      "uid": "5351701A760001",
+      "nama": "Mojokerto",
+      "kategori": "legends",
+      "gambar": "/img/mojokerto.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Pusat peninggalan Kerajaan Majapahit dan seni atraksi banteng bertanduk kayu."
+    },
+    {
+      "uid": "53F5711A760001",
+      "nama": "Nganjuk",
+      "kategori": "legends",
+      "gambar": "/img/nganjuk.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Ritual mandi air terjun bulan Suro agar awet muda."
+    },
+    {
+      "uid": "539A711A760001",
+      "nama": "Ngawi",
+      "kategori": "legends",
+      "gambar": "/img/ngawi.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Tarian ceria penghibur para pekerja jalan raya zaman kolonial Belanda."
+    },
+    {
+      "uid": "5342701A760001",
+      "nama": "Pacitan",
+      "kategori": "legends",
+      "gambar": "/img/pacitan.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Festival perkusi bambu meriah warisan tradisi membangunkan sahur warga."
+    },
+    {
+      "uid": "53EB711A760001",
+      "nama": "Pamekasan",
+      "kategori": "legends",
+      "gambar": "/img/pamekasan.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Batik pesisir berwarna cerah dipadu tarian topeng berirama hentakan kaki."
+    },
+    {
+      "uid": "53EC711A760001",
+      "nama": "Pasuruan",
+      "kategori": "legends",
+      "gambar": "/img/pasuruan.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Ritual Suku Tengger melarung hasil bumi ke kawah Gunung Bromo."
+    },
+    {
+      "uid": "53F3711A760001",
+      "nama": "Ponorogo",
+      "kategori": "legends",
+      "gambar": "/img/ponorogo.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Topeng Dhadak Merak seberat lima puluh kilogram diangkat menggunakan gigi."
+    },
+    {
+      "uid": "53E6711A760001",
+      "nama": "Probolinggo",
+      "kategori": "legends",
+      "gambar": "/img/probolinggo.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Tarian rakyat energik perpaduan gerakan pencak silat dan musik hadrah."
+    },
+    {
+      "uid": "5348701A760001",
+      "nama": "Sampang",
+      "kategori": "legends",
+      "gambar": "/img/sampang.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Parade musik perkusi tradisional meriah dengan dekorasi panggung hias megah."
+    },
+    {
+      "uid": "538F711A760001",
+      "nama": "Sidoarjo",
+      "kategori": "legends",
+      "gambar": "/img/sidoarjo.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Tarian pesisir menggambarkan ketangguhan istri nelayan menanti suami melaut."
+    },
+    {
+      "uid": "53ED711A760001",
+      "nama": "Situbondo",
+      "kategori": "legends",
+      "gambar": "/img/situbondo.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Ritual syukur nelayan melarung sesaji disertai lantunan tembang macapat Madura."
+    },
+    {
+      "uid": "5340701A760001",
+      "nama": "Sumenep",
+      "kategori": "legends",
+      "gambar": "/img/sumenep.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Satu-satunya keraton di Jawa Timur dengan musik terompet kerucut Saronen."
+    },
+    {
+      "uid": "5352701A760001",
+      "nama": "Trenggalek",
+      "kategori": "legends",
+      "gambar": "/img/trenggalek.jpg",
+      "audio": "/audio/trenggalek_aud.mp3",
+      "fakta": "Tarian kuda berkepala raksasa simbol kemenangan warga melawan hama."
+    },
+    {
+      "uid": "53A0711A760001",
+      "nama": "Tuban",
+      "kategori": "legends",
+      "gambar": "/img/tuban.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Teater rakyat akrobatik petani lengkap dengan atraksi berjalan di bambu."
+    },
+    {
+      "uid": "53A1711A760001",
+      "nama": "Tulungagung",
+      "kategori": "legends",
+      "gambar": "/img/tulungagung.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Enam penari menari kompak sambil menabuh kendang di pinggang."
+    },
+    {
+      "uid": "00000008",
+      "nama": "Infinity",
+      "kategori": "legends",
+      "gambar": "/img/reshiram.jpg",
+      "audio": "/audio/lustmarino.mp3",
+      "fakta": "Kayu jati kuat dan awet, sering dipakai untuk membuat meja dan kursi."
+    }
+  ]
+}

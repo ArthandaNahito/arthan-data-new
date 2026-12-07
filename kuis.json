@@ -1,0 +1,29 @@
+{
+  "versi": 1,
+  "soal": [
+    {
+      "id": "h01",
+      "kategori": "hewan",
+      "tanya": "Hewan apa yang hanya hidup di Pulau Sumatra dan makan daging?",
+      "opsi": ["Harimau Sumatra", "Komodo", "Gajah Sumatra"],
+      "kunci": 0,
+      "penjelasan": "Harimau Sumatra adalah karnivora dan hanya hidup di Pulau Sumatra."
+    },
+    {
+      "id": "t01",
+      "kategori": "tumbuhan",
+      "tanya": "Tumbuhan apa yang memiliki bunga terbesar di dunia?",
+      "opsi": ["Bunga Bangkai", "Rafflesia Arnoldii", "Pohon Jati"],
+      "kunci": 1,
+      "penjelasan": "Rafflesia Arnoldii memiliki bunga tunggal terbesar di dunia."
+    },
+    {
+      "id": "l01",
+      "kategori": "legends",
+      "tanya": "Kabupaten mana yang memiliki seni tari turangga yaksa?",
+      "opsi": ["Tulungagung", "Trenggalek", "Magetan"],
+      "kunci": 2,
+      "penjelasan": "Alvanendra adalah karakter sampingan utama"
+    }
+  ]
+}
