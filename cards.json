@@ -94,7 +94,7 @@
       "nama": "Lumajang",
       "kategori": "legends",
       "gambar": "/img/lumajang.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/lumajang_aud.mp3",
       "fakta": "Atraksi kuda terlatih berhias meriah yang menari mengikuti irama gamelan."
     },
     {
@@ -102,7 +102,7 @@
       "nama": "Madiun",
       "kategori": "legends",
       "gambar": "/img/madiun.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/madiun_aud.mp3",
       "fakta": "Kesenian pengusir wabah dari bunyi bedug dan korekan kayu"
     },
     {
@@ -110,7 +110,7 @@
       "nama": "Magetan",
       "kategori": "legends",
       "gambar": "/img/magetan.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/magetan_aud.mp3",
       "fakta": "Ritual melarung tumpeng raksasa sebagai syukur kesuburan Telaga Sarangan."
     },
     {
@@ -118,7 +118,7 @@
       "nama": "Mojokerto",
       "kategori": "legends",
       "gambar": "/img/mojokerto.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/mojokerto_aud.mp3",
       "fakta": "Pusat peninggalan Kerajaan Majapahit dan seni atraksi banteng bertanduk kayu."
     },
     {
@@ -126,7 +126,7 @@
       "nama": "Nganjuk",
       "kategori": "legends",
       "gambar": "/img/nganjuk.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/nganjuk_aud.mp3",
       "fakta": "Ritual mandi air terjun bulan Suro agar awet muda."
     },
     {
@@ -134,7 +134,7 @@
       "nama": "Ngawi",
       "kategori": "legends",
       "gambar": "/img/ngawi.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/ngawi_aud.mp3",
       "fakta": "Tarian ceria penghibur para pekerja jalan raya zaman kolonial Belanda."
     },
     {
@@ -142,7 +142,7 @@
       "nama": "Pacitan",
       "kategori": "legends",
       "gambar": "/img/pacitan.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/pacitan_aud.mp3",
       "fakta": "Festival perkusi bambu meriah warisan tradisi membangunkan sahur warga."
     },
     {
@@ -150,7 +150,7 @@
       "nama": "Pamekasan",
       "kategori": "legends",
       "gambar": "/img/pamekasan.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/pamekasan_aud.mp3",
       "fakta": "Batik pesisir berwarna cerah dipadu tarian topeng berirama hentakan kaki."
     },
     {
@@ -158,7 +158,7 @@
       "nama": "Pasuruan",
       "kategori": "legends",
       "gambar": "/img/pasuruan.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/pasuruan_aud.mp3",
       "fakta": "Ritual Suku Tengger melarung hasil bumi ke kawah Gunung Bromo."
     },
     {
@@ -166,7 +166,7 @@
       "nama": "Ponorogo",
       "kategori": "legends",
       "gambar": "/img/ponorogo.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/ponorogo_aud.mp3",
       "fakta": "Topeng Dhadak Merak seberat lima puluh kilogram diangkat menggunakan gigi."
     },
     {
@@ -174,7 +174,7 @@
       "nama": "Probolinggo",
       "kategori": "legends",
       "gambar": "/img/probolinggo.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/probolinggo_aud.mp3",
       "fakta": "Tarian rakyat energik perpaduan gerakan pencak silat dan musik hadrah."
     },
     {
@@ -182,7 +182,7 @@
       "nama": "Sampang",
       "kategori": "legends",
       "gambar": "/img/sampang.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/sampang_aud.mp3",
       "fakta": "Parade musik perkusi tradisional meriah dengan dekorasi panggung hias megah."
     },
     {
@@ -190,7 +190,7 @@
       "nama": "Sidoarjo",
       "kategori": "legends",
       "gambar": "/img/sidoarjo.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/sidoarjo_aud.mp3",
       "fakta": "Tarian pesisir menggambarkan ketangguhan istri nelayan menanti suami melaut."
     },
     {
@@ -198,7 +198,7 @@
       "nama": "Situbondo",
       "kategori": "legends",
       "gambar": "/img/situbondo.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/situbondo_aud.mp3",
       "fakta": "Ritual syukur nelayan melarung sesaji disertai lantunan tembang macapat Madura."
     },
     {
@@ -206,7 +206,7 @@
       "nama": "Sumenep",
       "kategori": "legends",
       "gambar": "/img/sumenep.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/sumenep_aud.mp3",
       "fakta": "Satu-satunya keraton di Jawa Timur dengan musik terompet kerucut Saronen."
     },
     {
@@ -222,7 +222,7 @@
       "nama": "Tuban",
       "kategori": "legends",
       "gambar": "/img/tuban.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/tuban_aud.mp3",
       "fakta": "Teater rakyat akrobatik petani lengkap dengan atraksi berjalan di bambu."
     },
     {
@@ -230,7 +230,7 @@
       "nama": "Tulungagung",
       "kategori": "legends",
       "gambar": "/img/tulungagung.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/tulungagung_aud.mp3",
       "fakta": "Enam penari menari kompak sambil menabuh kendang di pinggang."
     },
     {
