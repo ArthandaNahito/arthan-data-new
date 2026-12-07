@@ -6,7 +6,7 @@
       "nama": "Bangkalan",
       "kategori": "legends",
       "gambar": "/img/bangkalan.jpg",
-      "audio": "/audio/xcool.mp3",
+      "audio": "/audio/bangkalan_aud.mp3",
       "fakta": "Pacuan dua pasang sapi berhias mahkota melaju kencang di lintasan."
     },
     {
@@ -14,7 +14,7 @@
       "nama": "Banyuwangi",
       "kategori": "legends",
       "gambar": "/img/banyuwangi.jpg",
-      "audio": "/audio/myordinarylife.mp3",
+      "audio": "/audio/banyuwangi_aud.mp3",
       "fakta": "Tarian penyambutan khas Suku Osing dengan mahkota omprok keemasan megah."
     },
     {
@@ -22,7 +22,7 @@
       "nama": "Blitar",
       "kategori": "legends",
       "gambar": "/img/blitar.jpg",
-      "audio": "/audio/beggingyou.mp3",
+      "audio": "/audio/blitar_aud.mp3",
       "fakta": "Ritual memandikan pusaka gong keramat setiap bulan Maulid untuk keselamatan."
     },
     {
@@ -30,7 +30,7 @@
       "nama": "Bojonegoro",
       "kategori": "legends",
       "gambar": "/img/bojonegoro.jpg",
-      "audio": "/audio/dancing.mp3",
+      "audio": "/audio/bojonegoro_aud.mp3",
       "fakta": "Penari menirukan gerakan patah-patah boneka wayang kayu tiga dimensi."
     },
     {
@@ -38,7 +38,7 @@
       "nama": "Bondowoso",
       "kategori": "legends",
       "gambar": "/img/bondowoso.jpg",
-      "audio": "/audio/estcequetumaimes.mp3",
+      "audio": "/audio/bondowoso_aud.mp3",
       "fakta": "Tarian singa putih melambangkan keberanian tokoh pembabat alas wilayah Bondowoso."
     },
     {
@@ -46,7 +46,7 @@
       "nama": "Gresik",
       "kategori": "legends",
       "gambar": "/img/gresik.jpg",
-      "audio": "/audio/kaijusakanacation.mp3",
+      "audio": "/audio/gresik_aud.mp3",
       "fakta": "Lampion kubus bergambar cerita warga yang dinyalakan saat bulan Ramadan."
     },
     {
@@ -54,7 +54,7 @@
       "nama": "Jember",
       "kategori": "legends",
       "gambar": "/img/jember.jpg",
-      "audio": "/audio/loveme.mp3",
+      "audio": "/audio/jember_aud.mp3",
       "fakta": "Harmoni musik kentongan bambu pengiring arak-arakan boneka raksasa khas Jember."
     },
     {
@@ -70,7 +70,7 @@
       "nama": "Malang",
       "kategori": "legends",
       "gambar": "/img/kab_malang.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/kab_malang_aud.mp3",
       "fakta": "Pertunjukan topeng kayu berukir detail yang mengisahkan cerita Panji legendaris."
     },
     {
@@ -78,7 +78,7 @@
       "nama": "Kediri",
       "kategori": "legends",
       "gambar": "/img/kediri.jpg",
-      "audio": "/audio/lustmarino.mp3",
+      "audio": "/audio/kediri_aud.mp3",
       "fakta": "Seni kuda lumping legendaris dengan lecutan pecut menggelegar seperti tembakan."
     },
     {
@@ -235,7 +235,7 @@
     },
     {
       "uid": "5388EE0E140001",
-      "nama": "Percobaan Lega 1",
+      "nama": "Percobaan Lega 2",
       "kategori": "legends",
       "gambar": "/img/pokemoh_house.jpg",
       "audio": "/audio/littleroottownfix.mp3",
